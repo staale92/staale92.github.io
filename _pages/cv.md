@@ -1,6 +1,5 @@
 ---
-<!-- layout: archive -->
-title: ""
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,30 +8,28 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D. in Economics, Catholic University of Milan, 2022
-* 2nd level Master in Economics and Finance, Catholic University of Milan, 2018 
-* M.Sc. in Economics and Management of Public Administration and International Institutions, Bocconi University, 2016 
-* B.Sc. in Economics and Social Sciences , Bocconi University, 2014
+## Education
 
-Work experience
-======
-* 07/2023 - present: Senior Data Scientist (KPMG Advisory Lighthouse)
-  * I am mainly working on Natural Language Processing and applied Reinforcement Learning
+- Ph.D. in Economics, Catholic University of Milan, 2022
+- II level Master in Economics and Finance, Catholic University of Milan, 2018
+- M.Sc. in Economics and Management of Public Administration and International Institutions, Bocconi University, 2016
+- B.Sc. in Economics and Social Sciences, Bocconi University, 2014
 
-* 07/2022 - 05/2023: AI Researcher (ALBERT Inc.)
-  * I mainly did research on Reinforcement Learning and Vision-and-Language Navigation
+## Work Experience
 
-* 04/2019 - 06/2022: Data Scientist (ALBERT Inc.)
-  * I took part in several projects, primarily in the financial and healthcare sector 
+- **July 2023 - present:** Senior Data Scientist, KPMG Advisory Lighthouse
+  - Working primarily on natural language processing and causal inference in the Advanced Analytics & AI Labs Division.
+- **July 2022 - May 2023:** AI Research Scientist, ALBERT Inc.
+  - Conducted research on reinforcement learning and vision-and-language navigation.
+- **April 2019 - June 2022:** Data Scientist, ALBERT Inc.
+  - Delivered data science projects primarily in the financial and healthcare sectors.
+- **April 2016 - August 2016:** Intern, European Commission, DG for Economic and Financial Affairs
 
-Research experience
-======
-* 09/2020 - present: Visiting Researcher (The University of Tokyo)
-  * I am mainly doing research in computational epidemiology and on AI applications in the healthcare sector 
+## Research Experience
 
+- **June 2025 - present:** Founder and Principal Researcher, Studio Strata
+  - Leading independent research in mathematical economics, computational economics, and theoretical machine learning.
+- **September 2020 - present:** Visiting Researcher, The University of Tokyo
+  - Researching computational epidemiology and artificial intelligence applications in healthcare.
 
-More detailed information can be found in my [CV](https://staale92.github.io/files/CV_December2023.pdf) (<i>last update: December 2023</i>)
-
-
+[Download the full CV (updated August 2026)]({{ '/files/CV_August2026.pdf' | relative_url }}){: .btn .btn--primary}
