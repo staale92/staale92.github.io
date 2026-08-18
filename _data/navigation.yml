@@ -1,4 +1,3 @@
-# main links
 main:
   - title: "Publications"
     url: /publications/
@@ -7,4 +6,4 @@ main:
     url: /cv/
     
   - title: "Contact"
-    url: /contact/ 
+    url: /contact/
