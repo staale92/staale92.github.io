@@ -12,4 +12,4 @@ bundle exec jekyll build
 bundle exec jekyll serve
 ```
 
-Public page content is maintained in `_pages`, site metadata in `_config.yml`, and the current CV in `files/CV_August2026.pdf`.
+Public page content is maintained in `_pages`, site metadata in `_config.yml`, and the current CV in `files/CV_December2026.pdf`.

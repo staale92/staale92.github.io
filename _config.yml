@@ -87,7 +87,8 @@ author:
   avatar           : "profile.png"
   bio              : "Data Scientist and Researcher"
   location         : "Tokyo, JP"
-  employer         : "KPMG Japan"
+  employer         : "Trust Co., Ltd."
+  employer_url     : "https://trust-partner.co.jp/en/"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=5izUeQQAAAAJ&hl=en"
   email            : "alessio.staffini@bocconialumni.it"
