@@ -36,6 +36,6 @@ redirect_from:
 
 ## Professional Service
 
-I review manuscripts for journals including *Neurocomputing*, *npj Dementia*, and the *International Journal of Financial Studies*. My conference reviewing includes ICECER 2026, IOCMA 2026, ACDSA 2027, and CLeaR 2027.
+I serve as a reviewer for international conferences and academic journals published by Elsevier, Springer Nature, and MDPI.
 
 [Download the full CV (updated December 2026)]({{ '/files/CV_December2026.pdf' | relative_url }}){: .btn .btn--primary}
